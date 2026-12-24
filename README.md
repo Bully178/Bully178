@@ -7,6 +7,7 @@ Here are some ideas to get you started:
 -->
 - 🔭 I’m currently working on Lagermanufaktur
 - 🌱 I’m currently learning Python
+- 📻 I'm tinkering with ESP32 boards and my ATS Mini radio
 <!--
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
